@@ -1,9 +1,9 @@
 const cacheName = "Virtual Shield Team-Virtual Shield Project-0.1.0";
 const contentToCache = [
-    "Build/v3.loader.js",
-    "Build/v3.framework.js.unityweb",
-    "Build/v3.data.unityweb",
-    "Build/v3.wasm.unityweb",
+    "Build/virtualshieldproject.github.io.loader.js",
+    "Build/virtualshieldproject.github.io.framework.js.unityweb",
+    "Build/virtualshieldproject.github.io.data.unityweb",
+    "Build/virtualshieldproject.github.io.wasm.unityweb",
     "TemplateData/style.css"
 
 ];
